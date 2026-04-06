@@ -1,0 +1,331 @@
+[
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b509"
+    },
+    "entity": "domain_config",
+    "entity_id": "test15.domain",
+    "action": "create",
+    "created_at": "2026-04-06T19:16:12.144162+00:00",
+    "updated_at": "2026-04-06T19:16:12.144162+00:00",
+    "old_snapshot": null,
+    "new_snapshot": {
+      "domain": "test15.domain",
+      "ext_to_ext": false,
+      "system_user": false,
+      "start_date": "2026-04-06T00:00:00",
+      "max_audio_seconds": 5,
+      "min_audio_seconds": 2,
+      "created_at": "2026-04-06T19:16:12.144162+00:00",
+      "updated_at": "2026-04-06T19:16:12.144162+00:00",
+      "_id": {
+        "$oid": "69d4067c87eb7ba263f2b508"
+      }
+    },
+    "action_by": {
+      "user_id": "system",
+      "name": "System",
+      "email": null,
+      "role": null,
+      "client_id": null
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b510"
+    },
+    "entity": "domain_config",
+    "entity_id": "bluebird.domain",
+    "action": "update",
+    "created_at": "2026-04-06T18:42:03.991000+00:00",
+    "updated_at": "2026-04-06T18:42:03.991000+00:00",
+    "old_snapshot": {
+      "domain": "bluebird.domain",
+      "ext_to_ext": false,
+      "system_user": false,
+      "max_audio_seconds": 8,
+      "min_audio_seconds": 2,
+      "updated_at": "2026-04-03T09:10:30.000000+00:00"
+    },
+    "new_snapshot": {
+      "domain": "bluebird.domain",
+      "ext_to_ext": true,
+      "system_user": false,
+      "max_audio_seconds": 10,
+      "min_audio_seconds": 3,
+      "updated_at": "2026-04-06T18:42:03.991000+00:00"
+    },
+    "action_by": {
+      "user_id": "u-104",
+      "name": "Amina Yusuf",
+      "email": "amina@example.com",
+      "role": "admin",
+      "client_id": "client-02"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b511"
+    },
+    "entity": "routing_rule",
+    "entity_id": "support-after-hours",
+    "action": "create",
+    "created_at": "2026-04-06T17:18:20.440000+00:00",
+    "updated_at": "2026-04-06T17:18:20.440000+00:00",
+    "old_snapshot": null,
+    "new_snapshot": {
+      "name": "support-after-hours",
+      "priority": 4,
+      "destination": "voicemail",
+      "timezone": "America/New_York",
+      "active": true
+    },
+    "action_by": {
+      "user_id": "u-322",
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "operations",
+      "client_id": "client-01"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b512"
+    },
+    "entity": "phone_number",
+    "entity_id": "+1-202-555-0182",
+    "action": "update",
+    "created_at": "2026-04-06T16:50:55.120000+00:00",
+    "updated_at": "2026-04-06T16:50:55.120000+00:00",
+    "old_snapshot": {
+      "label": "West Sales",
+      "region": "US",
+      "voice_enabled": true,
+      "sms_enabled": false
+    },
+    "new_snapshot": {
+      "label": "West Sales Priority",
+      "region": "US",
+      "voice_enabled": true,
+      "sms_enabled": true
+    },
+    "action_by": {
+      "user_id": "u-155",
+      "name": "Nora Kim",
+      "email": "nora.kim@example.com",
+      "role": "support",
+      "client_id": "client-03"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b513"
+    },
+    "entity": "ivr_flow",
+    "entity_id": "welcome-flow-v2",
+    "action": "update",
+    "created_at": "2026-04-06T15:27:12.005000+00:00",
+    "updated_at": "2026-04-06T15:27:12.005000+00:00",
+    "old_snapshot": {
+      "version": 1,
+      "steps": 5,
+      "fallback_queue": "general-support"
+    },
+    "new_snapshot": {
+      "version": 2,
+      "steps": 7,
+      "fallback_queue": "priority-support"
+    },
+    "action_by": {
+      "user_id": "u-211",
+      "name": "Ethan Brooks",
+      "email": "ethan.brooks@example.com",
+      "role": "product",
+      "client_id": "client-02"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b514"
+    },
+    "entity": "user_profile",
+    "entity_id": "agent-440",
+    "action": "update",
+    "created_at": "2026-04-06T14:02:40.220000+00:00",
+    "updated_at": "2026-04-06T14:02:40.220000+00:00",
+    "old_snapshot": {
+      "name": "Layla Hassan",
+      "status": "pending_training",
+      "skills": [
+        "voice"
+      ]
+    },
+    "new_snapshot": {
+      "name": "Layla Hassan",
+      "status": "active",
+      "skills": [
+        "voice",
+        "billing"
+      ]
+    },
+    "action_by": {
+      "user_id": "u-104",
+      "name": "Amina Yusuf",
+      "email": "amina@example.com",
+      "role": "admin",
+      "client_id": "client-02"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b515"
+    },
+    "entity": "campaign",
+    "entity_id": "spring-retention-2026",
+    "action": "create",
+    "created_at": "2026-04-05T21:14:18.310000+00:00",
+    "updated_at": "2026-04-05T21:14:18.310000+00:00",
+    "old_snapshot": null,
+    "new_snapshot": {
+      "status": "draft",
+      "channels": [
+        "voice",
+        "sms"
+      ],
+      "owner": "Growth Ops",
+      "audience_size": 4200
+    },
+    "action_by": {
+      "user_id": "u-501",
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "role": "marketing",
+      "client_id": "client-05"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b516"
+    },
+    "entity": "campaign",
+    "entity_id": "legacy-dunning-run",
+    "action": "delete",
+    "created_at": "2026-04-05T18:08:44.170000+00:00",
+    "updated_at": "2026-04-05T18:08:44.170000+00:00",
+    "old_snapshot": {
+      "status": "paused",
+      "channels": [
+        "voice"
+      ],
+      "owner": "Collections"
+    },
+    "new_snapshot": null,
+    "action_by": {
+      "user_id": "u-322",
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "operations",
+      "client_id": "client-01"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b517"
+    },
+    "entity": "domain_config",
+    "entity_id": "sunset.domain",
+    "action": "delete",
+    "created_at": "2026-04-05T15:39:00.001000+00:00",
+    "updated_at": "2026-04-05T15:39:00.001000+00:00",
+    "old_snapshot": {
+      "domain": "sunset.domain",
+      "ext_to_ext": false,
+      "system_user": true,
+      "max_audio_seconds": 6,
+      "min_audio_seconds": 2
+    },
+    "new_snapshot": null,
+    "action_by": {
+      "user_id": "u-104",
+      "name": "Amina Yusuf",
+      "email": "amina@example.com",
+      "role": "admin",
+      "client_id": "client-02"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b518"
+    },
+    "entity": "phone_number",
+    "entity_id": "+1-202-555-0127",
+    "action": "create",
+    "created_at": "2026-04-05T12:11:06.512000+00:00",
+    "updated_at": "2026-04-05T12:11:06.512000+00:00",
+    "old_snapshot": null,
+    "new_snapshot": {
+      "label": "VIP Onboarding",
+      "region": "US",
+      "voice_enabled": true,
+      "sms_enabled": true,
+      "assigned_flow": "welcome-flow-v2"
+    },
+    "action_by": {
+      "user_id": "u-155",
+      "name": "Nora Kim",
+      "email": "nora.kim@example.com",
+      "role": "support",
+      "client_id": "client-03"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b519"
+    },
+    "entity": "ivr_flow",
+    "entity_id": "collections-menu",
+    "action": "delete",
+    "created_at": "2026-04-04T20:28:31.401000+00:00",
+    "updated_at": "2026-04-04T20:28:31.401000+00:00",
+    "old_snapshot": {
+      "version": 3,
+      "steps": 4,
+      "fallback_queue": "collections"
+    },
+    "new_snapshot": null,
+    "action_by": {
+      "user_id": "u-501",
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "role": "marketing",
+      "client_id": "client-05"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "69d4067c87eb7ba263f2b520"
+    },
+    "entity": "routing_rule",
+    "entity_id": "vip-escalation",
+    "action": "update",
+    "created_at": "2026-04-04T09:56:13.910000+00:00",
+    "updated_at": "2026-04-04T09:56:13.910000+00:00",
+    "old_snapshot": {
+      "priority": 1,
+      "destination": "queue-vip",
+      "active": false
+    },
+    "new_snapshot": {
+      "priority": 1,
+      "destination": "queue-vip",
+      "active": true
+    },
+    "action_by": {
+      "user_id": "u-322",
+      "name": "Jordan Lee",
+      "email": "jordan.lee@example.com",
+      "role": "operations",
+      "client_id": "client-01"
+    }
+  }
+]

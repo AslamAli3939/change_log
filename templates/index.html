@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Changelog Command Center</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Change intelligence</p>
+          <h1>Changelog Command Center</h1>
+          <p class="hero-copy">
+            Track creates, updates, and deletes across your platform with a clean audit trail,
+            fast filters, and side-by-side snapshots.
+          </p>
+        </div>
+        <div class="hero-card">
+          <p>Backend</p>
+          <strong>Flask + JSON</strong>
+          <span>Built for quick iteration before moving to a real database.</span>
+        </div>
+      </header>
+
+      <main class="dashboard-grid">
+        <section class="panel filters-panel">
+          <div class="panel-heading">
+            <h2>Filters</h2>
+            <button id="resetButton" class="ghost-button" type="button">Reset</button>
+          </div>
+
+          <form id="filtersForm" class="filters-form">
+            <label>
+              Search
+              <input id="queryInput" name="query" type="search" placeholder="Entity, actor, snapshot value">
+            </label>
+
+            <label>
+              Entity
+              <select id="entitySelect" name="entity">
+                <option value="">All entities</option>
+                {% for entity in entities %}
+                  <option value="{{ entity }}">{{ entity }}</option>
+                {% endfor %}
+              </select>
+            </label>
+
+            <label>
+              Action
+              <select id="actionSelect" name="action">
+                <option value="">All actions</option>
+                {% for action in actions %}
+                  <option value="{{ action }}">{{ action }}</option>
+                {% endfor %}
+              </select>
+            </label>
+
+            <label>
+              Actor
+              <input id="actorInput" name="actor" type="text" placeholder="e.g. Amina">
+            </label>
+          </form>
+        </section>
+
+        <section class="metrics-grid">
+          <article class="metric-card">
+            <span>Total changes</span>
+            <strong id="totalChanges">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>Creates</span>
+            <strong id="createChanges">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>Updates</span>
+            <strong id="updateChanges">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>Deletes</span>
+            <strong id="deleteChanges">0</strong>
+          </article>
+        </section>
+
+        <section class="panel timeline-panel">
+          <div class="panel-heading">
+            <h2>Change Timeline</h2>
+            <p id="resultCount">0 records</p>
+          </div>
+          <div id="recordList" class="record-list"></div>
+        </section>
+
+        <aside class="panel detail-panel">
+          <div class="panel-heading">
+            <h2>Details</h2>
+            <p>Select a record</p>
+          </div>
+
+          <div id="detailEmpty" class="detail-empty">
+            Pick a changelog entry to inspect metadata and compare old vs new snapshots.
+          </div>
+
+          <div id="detailContent" class="detail-content hidden">
+            <div class="detail-top">
+              <div>
+                <p id="detailEntity" class="detail-title"></p>
+                <p id="detailEntityId" class="detail-subtitle"></p>
+              </div>
+              <span id="detailAction" class="action-pill"></span>
+            </div>
+
+            <dl class="meta-grid">
+              <div>
+                <dt>Actor</dt>
+                <dd id="detailActor"></dd>
+              </div>
+              <div>
+                <dt>Role</dt>
+                <dd id="detailRole"></dd>
+              </div>
+              <div>
+                <dt>Created</dt>
+                <dd id="detailCreatedAt"></dd>
+              </div>
+              <div>
+                <dt>Record ID</dt>
+                <dd id="detailRecordId"></dd>
+              </div>
+            </dl>
+
+            <div class="snapshot-grid">
+              <section>
+                <div class="snapshot-heading">
+                  <h3>Old snapshot</h3>
+                </div>
+                <pre id="oldSnapshot"></pre>
+              </section>
+              <section>
+                <div class="snapshot-heading">
+                  <h3>New snapshot</h3>
+                </div>
+                <pre id="newSnapshot"></pre>
+              </section>
+            </div>
+          </div>
+        </aside>
+      </main>
+    </div>
+
+    <script>
+      window.dashboardConfig = {
+        apiUrl: "{{ url_for('changelogs') }}"
+      };
+    </script>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+  </body>
+</html>
